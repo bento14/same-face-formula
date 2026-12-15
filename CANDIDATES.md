@@ -63,3 +63,17 @@ Second pass after v1 (thinking_revised): see README "Revision" — tightened
 scene 3 so the mole stays visible (profile would hide the identity marker),
 added "no gradient sky / no glossy 3D" negatives, and spent the saved
 characters on the 2+-drift restore rule instead of a title flourish.
+
+## Reviser pass (thinking_revised, sliced critique of the 994-char entry)
+Weak slices found: S2 nose/hair-length vague ("narrow nose", no hair length);
+S3 palette had no colour roles and rim was unpinned "cool"; S4 pose default
+"¾" ambiguous, no aspect ratio; S1 scene 1 named no identity marker, so the
+lock was unproven there; S5 checklist missed gap/hairline/age-skin and "2+"
+was unclear. Fixes (995 chars, verified `python3 -P -s main.py`): "straight
+narrow nose", "fuller lower lip", "black bob" (length pinned); cream assigned
+as ground, rim pinned to palette teal (no off-palette colour); pose=¾ view,
+camera gains 4:5; scene 1 now "mole visible"; checklist adds gap/hairline and
+age/skin, "2✗=repaste locks,change {scene} only"; swap face "measured
+likewise". Paid for by cutting redundancy the hex/matte locks already cover
+(flat shadows, gradient, flash, duplicated scene-3 mole note) — copywriter
+5-pass: clarity over cleverness, every kept word checkable.
