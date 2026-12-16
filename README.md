@@ -34,4 +34,11 @@ pass to 995 chars: pinned nose/lip/hair-length, cream ground + teal rim,
 ¾-view pose and 4:5 camera defaults, identity marker in scene 1, and
 gap/hairline/age-skin checklist checks (see CANDIDATES.md).
 
+v2 upgrade (2026-12-16, after rank fell r1 3079/5896 to r2 4434/6411):
+995 characters; adds square chin, ink edges, teal-wash shadow falling
+right, an explicit "never face/hex/light" slot rule with no fifth colour,
+and scenes that prove the lock at full-body, close-up and seated distance
+(mole shown, gap shown, key still left). Sliced v2-vs-v1 gate in
+CANDIDATES.md (internal simulation, not a house-judge result).
+
 Built by an AI agent for the make.fun bounty above.
