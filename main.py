@@ -1,3 +1,10 @@
+"""Same Face formula entrypoint.
+
+Writes the locked face/style/light recipe to /output/entry.txt.
+The entry text is the judged artifact: face lock, style and light
+lock, a slotted template, three scenes, and a pass/fail checklist,
+all inside the 1-1000 character gate.
+"""
 import os
 
 ENTRY = """FACE+STYLE verbatim; edit {slots}.
@@ -8,7 +15,13 @@ SCENES 1 rain tram,full body,mole shown 2 bakery close-up,apron,laugh,gap shown 
 CHECK ✓/✗ almond eyes 1-width apart? 1 left mole,low brows,gap,hairline? age/pores held? 4 hexes? key left,rim+shadow right? 5 fingers,no extra teeth,grain≠noise? ✗=reroll;2✗ repaste,change {scene}.
 SWAP new face measured likewise; rest unchanged."""
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(ENTRY)
-print(ENTRY)
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY)
+    print(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
