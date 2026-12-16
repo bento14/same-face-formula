@@ -77,3 +77,24 @@ age/skin, "2✗=repaste locks,change {scene} only"; swap face "measured
 likewise". Paid for by cutting redundancy the hex/matte locks already cover
 (flat shadows, gradient, flash, duplicated scene-3 mole note) — copywriter
 5-pass: clarity over cleverness, every kept word checkable.
+
+## v2 upgrade (2026-12-16; r1 3079/5896 -> r2 4434/6411, score 500498)
+Method: copywriter 15 v2 angles before choosing, clarity over cleverness,
+5-pass edit (1511-char readable draft cut in passes to 995); eval-frameworks
+sliced gate v2 vs v1 per judge criterion, never aggregate-only. Internal
+simulation only — not a house-judge result.
+Angles: 1 readable prose (over gate) 2 photoreal switch 3 new character
+4 six-hex palette 5 profile scene 6 JSON block 7 more negatives only
+8 checklist-only expansion 9 scene-distance proof (full-body/close-up/seated)
+10 chin/jaw added 11 shadow-direction pinned 12 ink-edge style pin
+13 slot-change prohibition explicit 14 expression slot added (breaks the
+named four slots) 15 WINNER = 9+10+11+12+13 on the v1 locks.
+Sliced gate v2 vs v1: C1 complete formula tie (both face+style+light,
+template, 3 scenes, checklist, swap); C2 face lock v2 wins (square chin
+added, mole/gap shown in scenes, nothing measured dropped); C3 style/light
+v2 wins (ink edges + teal-wash shadow right added; cream ground, hexes,
+4300K key/rim kept); C4 reusability v2 wins ("never face/hex/light" +
+no 5th colour; four named slots+defaults and swap kept); C5 checklist
+v2 wins narrowly (rim+shadow direction checkable; hands/teeth/grain/
+palette/age checks kept). Paid for by cutting filler (dry-brush->dry grain,
+scene scarf/glance, camera eye-level) — every kept word checkable.
